@@ -1,1 +1,1 @@
-# [PickPle](https://github.com/prgrms-fe-devcourse/FEDC4_NIRVANA_Gidong/wiki)
+# [PickPle](https://github.com/Java-and-Script/pickple-front/wiki)

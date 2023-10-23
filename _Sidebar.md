@@ -3,4 +3,9 @@
 ### [👨‍👩‍👧‍👦 팀 문화](https://github.com/Java-and-Script/pickple-front/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80-%EB%AC%B8%ED%99%94)
 ### [👨‍💻 코딩 컨벤션](https://github.com/Java-and-Script/pickple-front/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ### [🛠️ 기술 스택](https://github.com/Java-and-Script/pickple-front/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
-### [🏃스프린트 ](https://github.com/Java-and-Script/pickple-front/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
+### [🏃스프린트 ]()
+<ul>
+  <li><a href="https://github.com/Java-and-Script/pickple-front/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">📝 1차</a></li>
+  <li><a href="#">📝 2차</a></li>
+  <li><a href="#">📝 3차</a></li>
+</ul>

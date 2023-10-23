@@ -4,9 +4,9 @@
 ### [🐈‍⬛ GitHub 규칙](https://github.com/Java-and-Script/pickple-front/wiki/GitHub-%EA%B7%9C%EC%B9%99)
 ### [👨‍💻 코딩 컨벤션](https://github.com/Java-and-Script/pickple-front/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ### [🛠️ 기술 스택](https://github.com/Java-and-Script/pickple-front/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+### [⚙️ 프로젝트 설정](https://github.com/Java-and-Script/pickple-front/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)
 ### [🏃스프린트 ]()
 <ul>
   <li><a href="https://github.com/Java-and-Script/pickple-front/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">📝 1차</a></li>
 </ul>
 
-### [⚙️ 프로젝트 설정](https://github.com/Java-and-Script/pickple-front/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)

@@ -6,6 +6,4 @@
 ### [🏃스프린트 ]()
 <ul>
   <li><a href="https://github.com/Java-and-Script/pickple-front/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">📝 1차</a></li>
-  <li><a href="#">📝 2차</a></li>
-  <li><a href="#">📝 3차</a></li>
 </ul>

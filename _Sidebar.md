@@ -9,4 +9,4 @@
   <li><a href="https://github.com/Java-and-Script/pickple-front/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">📝 1차</a></li>
 </ul>
 
-### [⚙️ 프로젝트 설정]()
+### [⚙️ 프로젝트 설정](https://github.com/Java-and-Script/pickple-front/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%B8%ED%8C%85)

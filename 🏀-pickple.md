@@ -47,15 +47,15 @@
 ## 저희 팀원들을 소개합니다!
 <table>
  <tr>
-    <td align="center"><a href="https://github.com/imb96"><img src="https://avatars.githubusercontent.com/1g2g" width="130px;" alt=""></a></td>
-    <td align="center"><a href="https://github.com/hyesung99"><img src="https://avatars.githubusercontent.com/imb96" width="130px;" alt=""></a></td>
-    <td align="center"><a href="https://github.com/nayeon-hub"><img src="https://avatars.githubusercontent.com/dlwl98" width="130px;" alt=""></a></td>
-    <td align="center"><a href="https://github.com/suyeon1218"><img src="https://avatars.githubusercontent.com/1eecan" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/1g2g"><img src="https://avatars.githubusercontent.com/1g2g" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/imb96"><img src="https://avatars.githubusercontent.com/imb96" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/dlwl98"><img src="https://avatars.githubusercontent.com/dlwl98" width="130px;" alt=""></a></td>
+    <td align="center"><a href="https://github.com/1eecan"><img src="https://avatars.githubusercontent.com/1eecan" width="130px;" alt=""></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/1g2g"><b>강원지</b></a></td>
     <td align="center"><a href="https://github.com/imb96"><b>김민재</b></a></td>
-    <td align="center"><a href="https://github.com/nayeon-hub"><b>이진욱<b></b></a></td>
-    <td align="center"><a href="https://github.com/suyeon1218"><b>이찬</b></a></td>
+    <td align="center"><a href="https://github.com/dlwl98"><b>이진욱<b></b></a></td>
+    <td align="center"><a href="https://github.com/1eecan"><b>이찬</b></a></td>
   </tr>
 </table>

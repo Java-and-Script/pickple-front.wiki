@@ -134,7 +134,7 @@ Merged | Merge 완료된 작업
 <h3>Commit 컨벤션</h3>
 
 ```
-💡 feat: #1 xxx 기능 추가
+feat: #1 xxx 기능 추가
 fix: #2 xxx 기능 수정
 docs: #3 xxx 문서 수정
 style: #4 xxx 코드 수정

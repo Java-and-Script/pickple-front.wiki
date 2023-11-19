@@ -12,6 +12,5 @@
   <li><a href="https://github.com/Java-and-Script/pickple-front/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8#1%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">📝 1차</a></li>
   <li><a href="https://github.com/Java-and-Script/pickple-front/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8#2%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">📝 2차</a></li>
   <li><a href="https://github.com/Java-and-Script/pickple-front/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8#3%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">📝 3차</a></li>
+  <li><a href="https://github.com/Java-and-Script/pickple-front/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8#4%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8">📝 4차</a></li>
 </ul>
-
-

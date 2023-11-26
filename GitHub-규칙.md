@@ -1,7 +1,5 @@
 <h1>Project</h1>
 <h3>칸반보드 양식</h3>
-<p>No Status / Todo / In Progress / In Review / Merged</p>
-
 
 Status | 작업 설명
 -- | --
@@ -20,13 +18,15 @@ Merged | Merge 완료된 작업
 </ul>
 <h1>Branch</h1>
 <h3>Branch 전략</h3>
-<ul>
-<li>main</li>
-<li>develop</li>
-<li>feat</li>
-<li>hotfix</li>
-<li>refactor</li>
-</ul>
+
+브랜치명 | 설명
+-- | -- 
+main | 배포를 위한 브랜치 |  
+develop | 개발을 위한 브랜치 |  
+feature | 이슈단위 기능 작성을 위한 브랜치 | 
+hotfix | 급한 이슈가 생겼을 시 문제를 해결하는 브랜치 |  
+refactor | 코드를 리팩토링하는 브랜치 |
+
 <h3>Branch 명명</h3>
 <p><strong>feat/#이슈번호-기능명</strong>(길어지면 스네이크케이스)</p>
 <p>ex) feat/#11-button-test</p>
@@ -115,9 +115,10 @@ Merged | Merge 완료된 작업
 <h1>Merge</h1>
 <h3>Merge 전략</h3>
 <ul>
-<li><strong>feature→develop</strong> : squash &amp; merge</li>
-<li><strong>hotfix→develop</strong> : squash &amp; merge</li>
-<li><strong>develop→main</strong> : rebase &amp; merge</li>
+<li><strong>feature → develop</strong> : squash &amp; merge</li>
+<li><strong>hotfix → develop</strong> : squash &amp; merge</li>
+<li><strong>refactor → develop</strong> : rebase &amp; merge</li>
+<li><strong>develop → main</strong> : rebase &amp; merge</li>
 </ul>
 <h1>Label</h1>
 <ul>
@@ -150,4 +151,3 @@ design: #7 xxx 페이지 수정
 ### Commit 단위
 1 commit 1 action을 지향합니다.
 최대한 작은 단위로 커밋하려고 노력합시다.
-

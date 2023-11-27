@@ -81,33 +81,6 @@ refactor | 코드를 리팩토링하는 브랜치 |
 </ul>
 </li>
 </ul>
-<h1>Code Review</h1>
-
-💡 <strong>코어타임 전 고정 코드 리뷰 시간 갖기(1h)</strong></p>
-
-<h3>P-n rule</h3>
-<ul>
-<li>
-<p><strong>P1: 꼭 반영해주세요 (Request changes)</strong></p>
-<p>리뷰어는 PR의 내용이 서비스에 중대한 오류를 발생할 수 있는 가능성을 잠재하고 있는 등 중대한 코드 수정이 반드시 필요하다고 판단되는 경우, P1 태그를 통해 리뷰 요청자에게 수정을 요청합니다. 리뷰 요청자는 p1 태그에 대해 리뷰어의 요청을 반영하거나, 반영할 수 없는 합리적인 의견을 통해 리뷰어를 설득할 수 있어야 합니다.</p>
-</li>
-<li>
-<p><strong>P2: 적극적으로 고려해주세요 (Request changes)</strong></p>
-<p>작성자는 P2에 대해 수용하거나 만약 수용할 수 없는 상황이라면 적합한 의견을 들어 토론할 것을 권장합니다.</p>
-</li>
-<li>
-<p><strong>P3: 웬만하면 반영해 주세요 (Comment)</strong></p>
-<p>작성자는 P3에 대해 수용하거나 만약 수용할 수 없는 상황이라면 반영할 수 없는 이유를 들어 설명하거나 다음에 반영할 계획을 명시적으로(JIRA 티켓 등으로) 표현할 것을 권장합니다. Request changes 가 아닌 Comment 와 함께 사용됩니다.</p>
-</li>
-<li>
-<p><strong>P4: 반영해도 좋고 넘어가도 좋습니다 (Approve)</strong></p>
-<p>작성자는 P4에 대해서는 아무런 의견을 달지 않고 무시해도 괜찮습니다. 해당 의견을 반영하는 게 좋을지 고민해 보는 정도면 충분합니다.</p>
-</li>
-<li>
-<p><strong>P5: 그냥 사소한 의견입니다 (Approve)</strong></p>
-<p>작성자는 P5에 대해 아무런 의견을 달지 않고 무시해도 괜찮습니다.</p>
-</li>
-</ul>
 <h3>코드 리뷰 작성 전 참고하기</h3>
 <p><a href="https://engineering.linecorp.com/ko/blog/effective-codereview">효과적인 코드 리뷰를 위해서</a></p>
 <p><a href="https://techblog.woowahan.com/7152/">공통시스템개발팀 코드 리뷰 문화 개선 이야기 | 우아한형제들 기술블로그</a></p>

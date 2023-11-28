@@ -10,7 +10,7 @@
 ### [2.3. 기술 스택 및 파일 구조](https://github.com/Java-and-Script/pickple-front/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EB%B0%8F-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EC%A1%B0)
 
 ## 3. 협업 및 컨벤션
-### [3.1. 스프린트]()
+### [3.1. 스프린트](https://github.com/Java-and-Script/pickple-front/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 ### [3.2. 이슈 템플릿 & PR 템플릿]()
 ### [3.3. 버전 관리]()
 ### [3.4. 코드 컨벤션]()

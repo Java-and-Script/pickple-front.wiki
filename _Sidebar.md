@@ -11,7 +11,7 @@
 
 ## 3. 협업 및 컨벤션
 ### [3.1. 스프린트](https://github.com/Java-and-Script/pickple-front/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
-### [3.2. 이슈 템플릿 & PR 템플릿]()
+### [3.2. 깃허브 관리 규칙](https://github.com/Java-and-Script/pickple-front/wiki/GitHub-%EA%B7%9C%EC%B9%99)
 ### [3.3. 버전 관리]()
 ### [3.4. 코드 컨벤션](https://github.com/Java-and-Script/pickple-front/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 ### [3.5. 패키지 구조]()

@@ -2,7 +2,7 @@
 
 ## 1. 팀 소개
 ### [1.1. 팀명 및 팀원](https://github.com/Java-and-Script/pickple-front/wiki/%ED%8C%80%EC%9B%90-%EB%B0%8F-%ED%8C%80%EB%AA%85)
-### [1.2. 팀 문화](https://github.com/Java-and-Script/pickple-front/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80-%EB%AC%B8%ED%99%94)
+### [1.2. 팀 문화](https://github.com/Java-and-Script/pickple-front/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
 
 ## 2. 프로젝트 소개
 ### [2.1. 기획 및 주요 기능](https://github.com/Java-and-Script/pickple-front/wiki/%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)

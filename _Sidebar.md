@@ -1,4 +1,21 @@
-# [pickple](https://github.com/Java-and-Script/pickple-front/wiki)
+# [Home](https://github.com/Java-and-Script/pickple-front/wiki)
+
+## 1. 팀 소개
+### [1.1. 팀명 및 팀원]()
+### [1.2. 팀 문화](https://github.com/Java-and-Script/pickple-front/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80-%EB%AC%B8%ED%99%94)
+
+## 2. 프로젝트 소개
+### [2.1. 기획 및 주요 기능]()
+### [2.2. 서비스 정책]()
+### [2.3. 기술 스택 및 구조도]()
+
+## 3. 협업 및 컨벤션
+### [3.1. 스프린트]()
+### [3.2. 이슈 템플릿 & PR 템플릿]()
+### [3.3. 버전 관리]()
+### [3.4. 코드 컨벤션]()
+### [3.5. 패키지 구조]()
+
 ### [👨‍👩‍👧‍👦 팀 문화](https://github.com/Java-and-Script/pickple-front/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%ED%8C%80-%EB%AC%B8%ED%99%94)
 ### [❤️ 픽플 사전](https://github.com/Java-and-Script/pickple-front/wiki/%ED%94%BD%ED%94%8C-%EC%82%AC%EC%A0%84)
 ### [📜 페이지 별 명세](https://github.com/Java-and-Script/pickple-front/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B3%84-%EB%AA%85%EC%84%B8)

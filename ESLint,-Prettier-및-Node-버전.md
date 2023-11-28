@@ -43,10 +43,3 @@
     ```
     nvm alias default 18.18.1
     ```
-    
-
-# 폴더 구조(대충 논의만 기록, 미정)
-
-- index.ts: 폴더 내부에 있는 파일 import하는 용도로만 사용
-- common에는 도메인에 종속되지 않은 컴포넌트만
-- 이미지는 src폴더 밖 public/assets

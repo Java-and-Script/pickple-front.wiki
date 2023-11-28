@@ -6,7 +6,7 @@
 
 ## 2. 프로젝트 소개
 ### [2.1. 기획 및 주요 기능](https://github.com/Java-and-Script/pickple-front/wiki/%EA%B8%B0%ED%9A%8D-%EB%B0%8F-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
-### [2.2. 서비스 정책]()
+### [2.2. 서비스 정책](https://github.com/Java-and-Script/pickple-front/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%A0%95%EC%B1%85)
 ### [2.3. 기술 스택 및 구조도]()
 
 ## 3. 협업 및 컨벤션
